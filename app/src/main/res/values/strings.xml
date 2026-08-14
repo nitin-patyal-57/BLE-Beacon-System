@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Beacon Finder</string>
+    <string name="notification_channel_beacon_detection">Beacon Detection</string>
+    <string name="notification_channel_beacon_detection_desc">Alerts when a saved beacon comes back into range</string>
+    <string name="notification_channel_monitoring_service">Beacon Monitoring Service</string>
+    <string name="notification_channel_monitoring_service_desc">Ongoing notification while background monitoring is active</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <!--
+        Compose owns all real theming (see ui/theme/Theme.kt). This XML theme only
+        needs to exist so the manifest / launch splash have a valid style to point
+        at before the first Compose frame is drawn.
+    -->
+    <style name="Theme.BeaconFinder" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/ic_launcher_background</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
